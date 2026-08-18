@@ -1,0 +1,6 @@
+{
+  "name": "EduSync",
+  "description": "School management system for primary and secondary schools in Uganda. Enter data once, generate documents automatically.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
